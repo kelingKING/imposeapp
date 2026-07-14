@@ -1,14 +1,13 @@
 {
   "name": "impose-tauri",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Impose — PDF imposition tool, native desktop app",
+  "private": true,
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "devDependencies": {
     "@tauri-apps/cli": "^1.6.3"
   }
